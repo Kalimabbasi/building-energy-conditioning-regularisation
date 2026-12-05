@@ -1,0 +1,14 @@
+# Jupyter & Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary extracted zips
+*.zip
+
+# OS metadata
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
